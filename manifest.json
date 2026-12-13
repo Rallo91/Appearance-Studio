@@ -3,7 +3,7 @@
     "name": "Appearance Studio — English",
     "description": "Customize Spotify with transparent panels, custom and dynamic wallpapers, accent colors, lyrics and presets in real time. Inspired by Hazy.",
     "preview": "preview.png",
-    "main": "Appearance Studio - English/appearance-studio.js",
+    "main": "Appearance Studio - English/appearance-studio-v1.0.1.js",
     "readme": "README.md",
     "authors": [
       {
@@ -21,7 +21,7 @@
     "name": "Appearance Studio — Español",
     "description": "Personaliza Spotify con paneles transparentes, fondos personalizados y dinámicos, colores, letras y ajustes preestablecidos en tiempo real. Inspirado en Hazy.",
     "preview": "preview.png",
-    "main": "Appearance Studio - Español/appearance-studio.js",
+    "main": "Appearance Studio - Español/appearance-studio-v1.0.1.js",
     "readme": "README.es.md",
     "authors": [
       {
