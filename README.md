@@ -2,6 +2,12 @@
 
 **Made by @Rallo91**
 
+### About the development
+
+Appearance Studio started as a personal project and was developed with substantial assistance from ChatGPT for code generation, debugging, optimization and documentation. Visual design decisions, testing and project maintenance are handled by **_@Rallo91_**.
+
+The project is open-source, and constructive feedback and contributions are welcome.
+
 [Español](README.es.md)
 
 A floating visual customization editor for Spotify desktop. Includes live background and accent controls, panel opacity, lyrics styling, screen-specific settings, automatic navigation, and JSON presets. Supports independent wallpapers without requiring Hazy.
