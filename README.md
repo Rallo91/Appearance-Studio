@@ -21,3 +21,11 @@ spicetify apply
 Disable overlapping custom CSS if it causes conflicts. Use the main menu to choose a screen, then adjust its controls. The editor saves locally; export presets before clearing Spotify data. Both languages use the same settings format. Spotify updates may affect selectors or automatic navigation. Windows is the development platform; other platforms are not verified.
 
 Independent community extension; not affiliated with Spotify or Spicetify. See LICENSE.
+
+## Changes in v1.0.1
+
+- Fixed right sidebar overlap in full-screen lyrics and titles behind the expanded library.
+- Fixed image fades and colored backgrounds in mixes and artist radio playlists.
+- Rounded video corners.
+- Added customizable notifications (background, text, icon, corners, blur and shadow).
+- Existing presets remain compatible.
