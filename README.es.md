@@ -2,6 +2,12 @@
 
 **Creado por @Rallo91**
 
+### Sobre el desarrollo
+
+Appearance Studio nació como un proyecto personal y fue desarrollado con asistencia significativa de ChatGPT para la generación de código, corrección de errores, optimización y documentación. Las decisiones de diseño visual, las pruebas y el mantenimiento del proyecto están a cargo de **_@Rallo91_**.
+
+El proyecto es de código abierto y está abierto a sugerencias y contribuciones.
+
 [English](README.md)
 
 Editor visual flotante para Spotify de escritorio. Incluye fondos y colores en tiempo real, opacidad de paneles, letras, ajustes por pantalla, navegación automática y perfiles JSON. Permite usar fondos independientes sin requerir Hazy.
